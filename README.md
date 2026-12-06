@@ -24,30 +24,37 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. First, draw the horizontal reference line and mark the required points for constructing the chair.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+<img width="275" height="558" alt="Screenshot 2026-10-19 111456" src="https://github.com/user-attachments/assets/56ce6052-0b75-4138-b711-0188c13eaebe" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2. Draw the two front legs vertically, maintaining a width of 35 mm between their inner edges. Extend the legs to a height of 40 mm from the ground to the bottom of the seat.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3. Draw the seat horizontally, maintaining a depth of 43 mm and a thickness of 6 mm. The overall depth of the chair is 64 mm.
+4. Extrude the two rear legs upwards to form the backrest supports. Give them a slight backward inclination as shown in the figure.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+<img width="206" height="584" alt="Screenshot 2026-11-12 233342" src="https://github.com/user-attachments/assets/23f06a06-8182-4b6e-a402-86655705981f" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+5. Maintain a backrest height of 56 mm above the seat and provide rounded corners at the top.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+6. Draw the first horizontal backrest support between the two rear supports, maintaining a thickness of 4 mm and a gap of 12 mm from the top.
+
+7. Leave a gap of 16 mm below the first support and draw the second horizontal support with a thickness of 4 mm.
+
+8. Maintain a lower gap of 20 mm between the second support and the seat.
+
+9. Complete the chair by connecting all the supporting legs, seat and backrest properly. Draw the front view, side view and isometric view according to the given dimensions.
+
+10. Finally, darken the visible outlines, erase the unwanted construction lines and mark all the dimensions neatly.
+
+## SKETCHES: 
+
+<img width="625" height="663" alt="Screenshot 2026-12-01 162306" src="https://github.com/user-attachments/assets/944f1ff0-5fa7-4bb0-a3d6-5783125fd71e" />
+
 
 ## OUTPUT:
+
+<img width="981" height="713" alt="Screenshot 2026-12-01 222206" src="https://github.com/user-attachments/assets/fba67bae-34f1-4725-a24e-70435d99121e" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
